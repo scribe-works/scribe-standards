@@ -1,0 +1,8 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated / compiled rule bundles (reproducible via prompt-scribe)
+dist/
