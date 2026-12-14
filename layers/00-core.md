@@ -3,7 +3,7 @@
 ## 1. Documentation Segregation & Clean Root
 - **Root (Entrypoints only):** Keep the repository root clean (`README.md`, `CONTRIBUTING.md`, `LICENSE`, `.gitignore`). `CONTRIBUTING.md` acts as a lightweight human router to `spec/` and test commands.
 - **`SKILL.md` (Agent Contract):** Dense, zero-fluff CLI/protocol specification optimized for LLM priors (`OS -> Manifest`, `-DryRun` invariants).
-- **`spec/DESIGN_GUIDELINES.md` (or `docs/`):** Keep detailed architectural rules, schemas, and domain specs nested under `spec/` or `docs/` so the root never clutters as the project scales.
+- **`spec/` or `docs/` (pick ONE, never both):** Keep `DESIGN_GUIDELINES.md`, schemas, and domain specs nested under `docs/` (when project documentation already exists) or `spec/`, so the root stays clean without duplicating directories.
 
 ## 2. Version Control & Hygiene
 - Use atomic **Conventional Commits** (`feat:`, `fix:`, `docs:`, `test:`, `chore:`).
