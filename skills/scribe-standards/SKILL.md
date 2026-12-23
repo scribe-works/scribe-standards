@@ -20,3 +20,5 @@ description: Apply modular engineering standards and project scaffolding rules w
    - Rely on the project's local `DESIGN_GUIDELINES.md` and `SKILL.md` without pulling all upstream layers into context.
 3. **Flashback & Rule Friction:**
    - If a standard rule blocks progress, override it in the project and record a friction note/issue for `scribe-standards` so systemic bad rules are pruned.
+4. **Periodic Revision (Evolution):**
+   - When a growing project hits a new domain or stage not covered at bootstrap, diff relevant upstream `layers/*.md` against the local `DESIGN_GUIDELINES.md` and cherry-pick only what resolves real friction.
