@@ -1,3 +1,9 @@
+---
+name: std-layer-00-core
+description: "Layer 0 core engineering standards: documentation segregation, clean root, git hygiene, and scope discipline."
+layer: L4
+---
+
 # Core Engineering Standards (Layer 0)
 
 ## 1. Documentation Segregation & Clean Root

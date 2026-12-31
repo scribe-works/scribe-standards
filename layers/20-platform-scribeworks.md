@@ -1,3 +1,9 @@
+---
+name: std-layer-20-platform-scribeworks
+description: "Layer 2 ScribeWorks platform contract: ecosystem separation (envscribe, prompt-scribe, scribe-standards), CLI-first mutations, and DevDrive zone semantics."
+layer: L4
+---
+
 # ScribeWorks Ecosystem Contract (Layer 2 - Optional)
 
 ## 1. Ecosystem Separation

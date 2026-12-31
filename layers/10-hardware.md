@@ -1,3 +1,9 @@
+---
+name: std-layer-10-hardware
+description: "Layer 1 hardware/hybrid domain standards: schematics, PCB, firmware, CAD layout, and bring-up documentation."
+layer: L4
+---
+
 # Hardware & Hybrid Domain Standards (Layer 1)
 
 ## 1. Repository Layout

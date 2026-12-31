@@ -1,3 +1,9 @@
+---
+name: std-layer-10-software
+description: "Layer 1 software domain standards: zero-knowledge portability, dry-run safety, minimal dependencies, and testing."
+layer: L4
+---
+
 # Software Domain Standards (Layer 1)
 
 ## 1. Architecture & Portability
